@@ -1,16 +1,9 @@
-age = 18
-if age >= 18:
-    print("majeur")
+# #EX1
+number = float(input("enter a number: "))
+if number % 2 == 0:
+    print("paire")
 else:
-    print("mineur")
-
-note = 13
-if note >= 14:
-    print("bien")
-elif note >= 10:
-    print("passable")
-else:
-    print("non admis")
+    print("impaire")    
 
 
 
